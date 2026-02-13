@@ -1,4 +1,4 @@
-# my_first_app
+# project_flutter_trip
 
 A new Flutter project.
 
